@@ -1,0 +1,41 @@
+trip_id,trip_datetime,pickup_location,dropoff_location,fare_amount,tip_amount,surge_multiplier,distance_km,passenger_count,platform
+T0001,2025-01-01 07:35:00,Downtown,Airport,22.5,3.5,1.0,11.2,1,Uber
+T0002,2025-01-01 08:10:00,Midtown,Downtown,15.0,2.0,1.2,6.8,2,Uber
+T0003,2025-01-01 09:45:00,Airport,Suburb,34.0,5.5,1.4,18.6,1,Uber
+T0004,2025-01-01 12:20:00,Downtown,Old Town,18.0,2.5,1.0,7.1,3,Airbnb
+T0005,2025-01-01 17:05:00,Suburb,Downtown,27.5,4.0,1.3,12.4,2,Uber
+T0006,2025-01-01 18:40:00,Old Town,Midtown,16.0,2.2,1.1,5.7,1,Airbnb
+T0007,2025-01-01 20:15:00,Midtown,Suburb,21.0,3.0,1.2,9.5,2,Uber
+T0008,2025-01-02 06:55:00,Downtown,Airport,25.0,3.8,1.1,11.8,1,Uber
+T0009,2025-01-02 08:30:00,Suburb,Downtown,19.5,2.6,1.0,8.4,2,Airbnb
+T0010,2025-01-02 10:10:00,Airport,Midtown,29.0,4.5,1.3,14.9,1,Uber
+T0011,2025-01-02 13:25:00,Old Town,Downtown,17.2,2.1,1.0,6.2,2,Airbnb
+T0012,2025-01-02 16:50:00,Downtown,Suburb,24.0,3.5,1.2,10.7,3,Uber
+T0013,2025-01-02 18:20:00,Midtown,Airport,31.5,5.0,1.5,16.3,1,Uber
+T0014,2025-01-02 21:40:00,Suburb,Old Town,14.8,1.8,1.0,5.1,2,Airbnb
+T0015,2025-01-03 07:20:00,Downtown,Midtown,13.5,1.9,1.0,4.9,1,Uber
+T0016,2025-01-03 08:05:00,Airport,Downtown,30.2,4.8,1.4,15.6,1,Uber
+T0017,2025-01-03 11:30:00,Midtown,Old Town,12.7,1.6,1.0,4.4,2,Airbnb
+T0018,2025-01-03 14:10:00,Old Town,Suburb,20.5,2.7,1.1,9.3,2,Uber
+T0019,2025-01-03 17:45:00,Downtown,Airport,26.8,4.1,1.3,12.1,1,Uber
+T0020,2025-01-03 19:05:00,Suburb,Midtown,18.4,2.3,1.1,7.2,3,Airbnb
+T0021,2025-01-04 06:40:00,Downtown,Airport,24.6,3.9,1.1,11.4,1,Uber
+T0022,2025-01-04 09:00:00,Midtown,Downtown,14.2,1.8,1.0,6.1,2,Airbnb
+T0023,2025-01-04 12:35:00,Airport,Suburb,33.8,5.2,1.4,18.0,1,Uber
+T0024,2025-01-04 15:20:00,Old Town,Downtown,16.5,2.0,1.0,6.0,2,Airbnb
+T0025,2025-01-04 18:10:00,Downtown,Suburb,23.7,3.4,1.2,10.3,3,Uber
+T0026,2025-01-04 20:50:00,Suburb,Old Town,15.9,1.9,1.0,5.6,2,Airbnb
+T0027,2025-01-05 07:50:00,Downtown,Midtown,13.9,2.0,1.0,5.0,1,Uber
+T0028,2025-01-05 10:25:00,Airport,Downtown,31.1,4.9,1.5,16.0,1,Uber
+T0029,2025-01-05 13:15:00,Midtown,Suburb,19.8,2.8,1.1,8.7,2,Airbnb
+T0030,2025-01-05 17:30:00,Downtown,Airport,27.3,4.2,1.3,12.6,1,Uber
+T0031,2025-01-05 19:40:00,Old Town,Midtown,16.8,2.2,1.1,5.9,2,Airbnb
+T0032,2025-01-06 06:30:00,Downtown,Airport,25.4,3.7,1.2,11.9,1,Uber
+T0033,2025-01-06 08:15:00,Suburb,Downtown,20.1,2.5,1.1,8.8,2,Airbnb
+T0034,2025-01-06 11:55:00,Airport,Old Town,28.6,4.3,1.3,14.2,1,Uber
+T0035,2025-01-06 14:40:00,Midtown,Downtown,14.9,1.9,1.0,6.4,2,Airbnb
+T0036,2025-01-06 17:55:00,Downtown,Suburb,24.8,3.6,1.2,10.9,3,Uber
+T0037,2025-01-06 20:25:00,Suburb,Airport,29.9,4.6,1.4,15.1,1,Uber
+T0038,2025-01-07 07:10:00,Downtown,Midtown,14.1,2.1,1.0,5.2,1,Uber
+T0039,2025-01-07 09:35:00,Airport,Downtown,30.7,4.7,1.4,15.8,1,Uber
+T0040,2025-01-07 12:05:00,Old Town,Suburb,19.2,2.4,1.1,8.9,2,Airbnb
